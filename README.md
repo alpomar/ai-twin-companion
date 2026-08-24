@@ -102,14 +102,13 @@ Sample requests are in [`docs/bruno-endpoints`](docs/bruno-endpoints) (Bruno for
 - Winnie-the-Pooh by A. A. Milne - [Project Gutenberg](https://www.gutenberg.org/cache/epub/67098/pg67098.txt)
 - [Baeldung: Spring AI Ollama ChatGPT-like Chatbot](https://www.baeldung.com/spring-ai-ollama-chatgpt-like-chatbot)
 - [Infinite Circuits: Building a RAG System in Spring Boot with Ollama](https://www.infinitecircuits.dev/blogs/blog/building-a-simple-rag-system-in-spring-boot-with-ollama-REYhPlHHAcEcMR0mMVYe)
--->
 
 ---
+
+-->
+
+
 
 ## About
 
-I'm Filipe Albero Pomar - engineering manager, sometime product manager, still hands-on with the code. The digital twin at [alpomar.dev](https://alpomar.dev) is the public face; this repository is the technical layer I built alongside it to show the work behind the surface.
-
----
-
-*MIT License. See [LICENSE](LICENSE) for details.*
+I'm Filipe Albero Pomar. Engineering manager, sometime product manager, still hands-on with the code. Curious how? More at [alpomar.dev](https://alpomar.dev/)
