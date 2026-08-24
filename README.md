@@ -1,6 +1,6 @@
 # Digital Twin Companion
 
-The digital twin is at [alpomar.dev](https://alpomar.dev) - a closed-source chatbot running on Cloudflare Workers, using Gemini and prompt stuffing with my CV, testimonials, and background notes. This repository is its companion: a standalone technical project exploring the RAG mechanics that sit beneath that kind of system.
+The digital twin is at [alpomar.dev](https://alpomar.dev) - a closed-source chatbot running on Cloudflare Workers, using Gemini and prompt stuffing (with my CV, testimonials, and notes). This repository is its companion: a standalone technical project exploring the RAG mechanics that sit beneath that kind of system.
  
 The goal of the companion is to go past what most RAG tutorials skip over - how documents get split into retrievable units, how chunk boundaries should respect a model's context window, and what concretely changes in a response when retrieval is added versus removed. It runs entirely on local models, no API keys, no cloud inference.
  
