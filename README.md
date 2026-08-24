@@ -6,8 +6,6 @@ The actual digital twin lives in a separate closed-source repository. It runs on
 
 Because the goal here is to demonstrate the pipeline rather than replicate the knowledge base, the corpus is Winnie-the-Pooh (public domain). Retrieval behaviour is easy to verify by hand against a text anyone can read.
 
----
-
 ## What it explores
 
 ### Heading-aware semantic chunking
@@ -31,8 +29,6 @@ Two endpoints expose the same underlying model so the effect of retrieval is dir
 
 Asking both endpoints "What's the name of the donkey?" against the Winnie-the-Pooh text is the canonical test. The plain endpoint invents or hedges; the RAG endpoint cites the book.
 
----
-
 ## Architecture
 
 **Ingestion** (once on startup if no snapshot exists):
@@ -50,15 +46,11 @@ POST /api/bot/chat      → OllamaChatModel + in-memory history          → res
 POST /api/bot/chat-rag  → QuestionAnswerAdvisor (vector search) + LLM  → grounded response
 ```
 
----
-
 ## Prerequisites
 
 - Java 21
 - Maven
 - [Ollama](https://ollama.com) installed locally
-
----
 
 ## Setup
 
@@ -73,8 +65,6 @@ mvn spring-boot:run
 In IntelliJ: Application configuration, main class `dev.alpomar.aichatbot.Application`, JDK 21.
 
 On first run, the app parses, chunks, and embeds `src/main/resources/data/Winnie-the-Pooh (A. A. Milne).md` and writes vectors to `vector_store.json`. Subsequent runs load that file directly.
-
----
 
 ## Testing the endpoints
 
@@ -94,8 +84,6 @@ Request body (same shape for both):
 
 Sample requests are in [`docs/bruno-endpoints`](docs/bruno-endpoints) (Bruno format; Postman or cURL work equally well).
 
----
-
 <!--
 ## References
 
@@ -103,11 +91,7 @@ Sample requests are in [`docs/bruno-endpoints`](docs/bruno-endpoints) (Bruno for
 - [Baeldung: Spring AI Ollama ChatGPT-like Chatbot](https://www.baeldung.com/spring-ai-ollama-chatgpt-like-chatbot)
 - [Infinite Circuits: Building a RAG System in Spring Boot with Ollama](https://www.infinitecircuits.dev/blogs/blog/building-a-simple-rag-system-in-spring-boot-with-ollama-REYhPlHHAcEcMR0mMVYe)
 
----
-
 -->
-
-
 
 ## About
 
