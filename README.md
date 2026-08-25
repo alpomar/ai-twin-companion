@@ -1,4 +1,4 @@
-# Digital Twin Companion
+# AI Twin Companion
 
 The digital twin is at [alpomar.dev](https://alpomar.dev) - a closed-source chatbot running on Cloudflare Workers, using Gemini and prompt stuffing (with my CV, testimonials, and notes). This repository is its companion: a standalone technical project exploring the RAG mechanics that sit beneath that kind of system.
  
